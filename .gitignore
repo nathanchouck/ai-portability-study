@@ -95,6 +95,10 @@ env/
 # dotenv
 .env
 .env.*
+!.env.example
+
+# demo scratch output
+out/
 
 # mypy
 .mypy_cache/
